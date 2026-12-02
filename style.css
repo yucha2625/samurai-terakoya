@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+.header__log {
+  width: 100px;
+}
+.header__menu {
+  background: none;
+  border: none;
+  padding: 0;
+}
+.header__menu span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background-color: #000;
+  margin: 6px 0;
+}
+.hero {
+  background-image: url(../images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 170px;
+  padding: 10px 14px;
+}
+.hero__title {
+  margin: 0;
+  color: #fff;
+  font-size: 28px;
+}
